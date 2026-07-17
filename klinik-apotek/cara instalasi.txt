@@ -1,0 +1,17 @@
+1. Install xampp difolder xampp installer
+2. copy Folder klinik-apotek yang telah diextract ke Folder C:\xampp\htdocs
+3. restore database dengan nama "klinik_apotekdb" ke MYSQL phpmyadmin
+4. silahkan digunakan dengan mengketikan localhost/klinik-apotek/
+5. login admin dapat dilihat di database, tabel petugas.
+
+Login admin:
+---------------------
+Login akses : admin
+password : 123456
+
+Login apoteker:
+---------------------
+login akses : apotek
+password: 123456
+
+Bisa diubah sesuai keinginan.
